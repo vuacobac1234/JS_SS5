@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LYTHUYET</title>
+</head>
+
+<body>
+    <script>
+        /*
+          I.mảng là gì: một biến lưu nhiều giá trị khác nhau
+          1.khai báo mảng
+          TỪ KHÓA KHAI BÁO BIẾN + TÊN MẢNG = []
+          let students=[]
+          2.truy cập phần từ trong mảng
+          +mảng có index bắt đầu = 0
+          +truy cập theo chỉ số index
+          3.đếm số lượng phần tử trong mảng. tên mảng . length
+          4.thao tác với mảng:
+          CRUD
+          C(create:thêm phần tử)
+            +push():phương thức thêm phần từ vào cuối mảng
+            +unshift():thêm phần tử vào đầu mảng
+            +splice():thêm phân tử vào vị trí bất kì
+                splice(index,deletcount,item)
+            +R(read):đọc,hiển thị
+            U(update):cập nhật
+                +cập nhật theo index
+                +dùng splice
+            D(delete):xóa phần tử
+            +pop():xóa phần tử cuối của mảng
+            +shift():xóa phần tử ở đầu mảng
+            +
+        */
+       let numbers=[1,5,3,6];
+       let students=["minh","nga","anh","duc"];
+       console.log(students[2]);
+       console.log("so luong phan tu trong mang students",students.length)
+       students.splice(2,0,"phương");
+       students.splice(3,1,"hoa");
+       console.log("students",students);
+       console.log(students[2]);
+       console.log("số lượng phần tử trong mảng students",students.length);
+       let scores = [];
+       scores.push(5);
+       scores.push(8);
+       scores.unshift(6);
+       console.log("mang scores",scores);
+
+       let courses = ["JS","HTML","CSS"]
+    </script>
+</body>
+
+</html>
